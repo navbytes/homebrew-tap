@@ -1,6 +1,6 @@
 cask "stackbar" do
-  version "0.42.3"
-  sha256 "8ab78d69c05f65c2886aa91fbaf7d57da46fa6f2f089ab64ee32781b55c56c42"
+  version "0.42.4"
+  sha256 "bbd87651ca74b54c4a78ff3f060e3b5dba86a6d055025b9e8b4d02933874c36d"
 
   url "https://github.com/navbytes/stackbar/releases/download/v#{version}/Stackbar-#{version}.zip",
       verified: "github.com/navbytes/stackbar/"
